@@ -2,18 +2,14 @@
 
 # Hi, I'm Jackson 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=C%2B%2B+Developer;Robotics+Engineering+Apprentice;Turning+Ideas+Into+Reality" alt="Animated introduction" />
-
 </div>
 
-### 🤖 About Me
+### About Me
 
 C++ developer with hands-on robotics and computer-vision projects
 
-Target C++ roles in robotics and embedded system.
-
-- Interested in **robotics and customed machine**
-- Goal: Build technology that solves real-world problems
+- Goal: become robotic Engineering.
+- Dream: Help the world get closer to futuristic.
 
 ### 🛠️ Languages & Tools
 
