@@ -8,12 +8,12 @@
 
 ### 🤖 About Me
 
-Junior C++ developer with hands-on robotics and computer-vision projects
+C++ developer with hands-on robotics and computer-vision projects
 
-Target C++ roles in robotics, embedded, game development and systems.
+Target C++ roles in robotics and embedded system.
 
-- ⚙️ Interested in **robotics and customed machine**
-- 🚀 Goal: Build technology that solves real-world problems
+- Interested in **robotics and customed machine**
+- Goal: Build technology that solves real-world problems
 
 ### 🛠️ Languages & Tools
 
